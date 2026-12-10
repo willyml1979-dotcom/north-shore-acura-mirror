@@ -1,7 +1,7 @@
 {
   "dealership": "North Shore Acura",
-  "generated_at": "2026-12-10T00:35:40",
-  "vehicle_count": 1142,
+  "generated_at": "2026-12-10T00:47:05",
+  "vehicle_count": 1147,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6116,20 +6116,8 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H76TM100784",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/52dcb4358eab.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H79TM101430",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/566abf32f56c.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H52TM101638",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/2d43e7592bc9.html",
       "condition": "new"
     },
     {
@@ -6193,12 +6181,6 @@
       "condition": "new"
     },
     {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H77TM101457",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/04216014db7b.html",
-      "condition": "new"
-    },
-    {
       "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H51TM101940",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/5153478ecb81.html",
@@ -6219,13 +6201,7 @@
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H7XTM101727",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/069f91197bb7.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H73TM101732",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/626d04c238a2.html",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/188efe836d49.html",
       "condition": "new"
     },
     {
@@ -6238,12 +6214,6 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H75TM101831",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/367feda5ce9c.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H55TM102332",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/fa602a315dc2.html",
       "condition": "new"
     },
     {
@@ -6308,12 +6278,6 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H51TM103140",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/4a28495f32fd.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H53TM103186",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/e16ae57761b4.html",
       "condition": "new"
@@ -6340,12 +6304,6 @@
       "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H55TM102699",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/a471049070d4.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H75TM102879",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/55a54732dcec.html",
       "condition": "new"
     },
     {
@@ -6494,6 +6452,12 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
+      "vin": "3HDSA2H76TM103801",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/57e23678c46b.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H78TM104111",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/f36996ac865d.html",
       "condition": "new"
@@ -6560,6 +6524,12 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H56TM104400",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/7eb0001aef46.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H50TM104280",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/8656d174bd05.html",
       "condition": "new"
@@ -6596,6 +6566,12 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H58TM104320",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/3c794034ff82.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H57TM104454",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/32de15c23975.html",
       "condition": "new"
@@ -6604,6 +6580,12 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H77TM104410",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/7f7fdb4f9b07.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX Platinum Elite A-SPEC2026 Acura",
+      "vin": "3HDSA2H74TM104686",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/39c72b4f3e0a.html",
       "condition": "new"
     },
     {
@@ -6616,6 +6598,18 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H77TM104679",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/723972faaf13.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H57TM104714",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/a6e9f9ad7432.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H59TM104908",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/87499fb5ee07.html",
       "condition": "new"
     },
     {
@@ -6697,6 +6691,12 @@
       "condition": "new"
     },
     {
+      "name": "Integra Elite A-Spec CVT2026 Acura",
+      "vin": "19UDE4H67TA800992",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/e7f79ccf0c00.html",
+      "condition": "new"
+    },
+    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H0XTL800744",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/eecf0655d331.html",
@@ -6706,12 +6706,6 @@
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H03TL800214",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/461ef75d05b3.html",
-      "condition": "new"
-    },
-    {
-      "name": "MDX Type S Ultra2026 Acura",
-      "vin": "5J8YD8H86TL800032",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/0b56f8beb8f8.html",
       "condition": "new"
     },
     {
@@ -6739,12 +6733,6 @@
       "condition": "new"
     },
     {
-      "name": "MDX A-SPEC2026 Acura",
-      "vin": "5J8YE1H01TL803127",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/1e1ae792763d.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX Type S Ultra2026 Acura",
       "vin": "5J8YD8H89TL800218",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/a50f37838aa3.html",
@@ -6757,21 +6745,9 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H9XTL803772",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/96f42e76d7ee.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H06TL803558",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/b60ceb9a72e1.html",
-      "condition": "new"
-    },
-    {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H93TL804018",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/6ff7cfc9867f.html",
       "condition": "new"
     },
     {
@@ -6829,15 +6805,15 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H90TL805658",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/4947115916e5.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H01TL805489",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/ce1ba10f7038.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H9XTL805649",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/b324df4be19b.html",
       "condition": "new"
     },
     {
@@ -6850,6 +6826,12 @@
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H01TL805606",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/eaeb0f60543c.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX A-SPEC2026 Acura",
+      "vin": "5J8YE1H02TL805629",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/ba55040317e4.html",
       "condition": "new"
     },
     {
@@ -6877,15 +6859,15 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H92TL806178",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/4b1f16d107cf.html",
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H85TL800510",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/901d25f4aa45.html",
       "condition": "new"
     },
     {
       "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H98TL806069",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/49c3cd628db0.html",
+      "vin": "5J8YE1H92TL806178",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/4b1f16d107cf.html",
       "condition": "new"
     },
     {
@@ -6898,6 +6880,60 @@
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H03TL805607",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/7cedfd807a1d.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H8XTL800440",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/3dce52d9e6ed.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H99TL804539",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/7fe4d837d072.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H9XTL806123",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/558cd7bad72d.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H81TL800438",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/e4fd0d87c6be.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H94TL806134",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/66d76211b9b7.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX A-SPEC2026 Acura",
+      "vin": "5J8YE1H02TL805999",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/e8d2d3b5307d.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H88TL800484",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/b341f4d20381.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H8XTL800485",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/4d33d2d5e932.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H98TL805875",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/f4413a1fb891.html",
       "condition": "new"
     },
     {
@@ -6916,12 +6952,6 @@
       "name": "RDX A-SPEC2026 Acura",
       "vin": "5J8TC2H64TL801592",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/6a173a54127d.html",
-      "condition": "new"
-    },
-    {
-      "name": "RDX Platinum Elite A-SPEC2026 Acura",
-      "vin": "5J8TC2H87TL802592",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/c451502c558f.html",
       "condition": "new"
     },
     {
