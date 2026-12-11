@@ -1,7 +1,7 @@
 {
   "dealership": "North Shore Acura",
-  "generated_at": "2026-12-10T00:47:05",
-  "vehicle_count": 1147,
+  "generated_at": "2026-12-10T23:59:14",
+  "vehicle_count": 1154,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,6 +27,12 @@
       "name": "Integra Type S 6MT2024 Acura",
       "vin": "19UDE5G92RA800425",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/d4480c00735e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Integra Elite A-Spec CVT2024 Acura",
+      "vin": "19UDE4H62RA800293",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/0ae6ce9fdcb2.html",
       "condition": "used"
     },
     {
@@ -484,6 +490,12 @@
       "condition": "used"
     },
     {
+      "name": "SQ7 4.0T quattro 8sp Tiptronic2020 Audi",
+      "vin": "WA1AWAF75LD008499",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/eb109a025616.html",
+      "condition": "used"
+    },
+    {
       "name": "SQ7 4.0 TFSI quattro2026 Audi",
       "vin": "WA1AWBF74TD012971",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/b742f793bb47.html",
@@ -547,12 +559,6 @@
       "name": "330i xDrive Sedan w/Premium Enhanced Package2021 BMW",
       "vin": "3MW5R7J09M8C06722",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/5332c4858f8e.html",
-      "condition": "used"
-    },
-    {
-      "name": "330i xDrive Sedan2026 BMW",
-      "vin": "3MW89CW09T8G31998",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/d7aa5a4b02ec.html",
       "condition": "used"
     },
     {
@@ -764,6 +770,12 @@
       "condition": "used"
     },
     {
+      "name": "X1 xDrive28i2023 BMW",
+      "vin": "WBX73EF03P5X75337",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/78968bf586f2.html",
+      "condition": "used"
+    },
+    {
       "name": "X1 M35i xDrive2024 BMW",
       "vin": "WBX13EF03R5021685",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/d4ce2d4320b0.html",
@@ -879,6 +891,12 @@
       "name": "Escalade 4WD Sport2024 Cadillac",
       "vin": "1GYS4EKT6RR302719",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/2b4ff220ed27.html",
+      "condition": "used"
+    },
+    {
+      "name": "Escalade 4WD Sport2025 Cadillac",
+      "vin": "1GYS9FRL2SR195106",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/2528cb4208c1.html",
       "condition": "used"
     },
     {
@@ -1444,15 +1462,15 @@
       "condition": "used"
     },
     {
-      "name": "Civic Sedan LX CVT2020 Honda",
-      "vin": "2HGFC2F50LH002011",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/9a573975c0c3.html",
+      "name": "Civic Sedan SE CVT2018 Honda",
+      "vin": "2HGFC2F64JH024423",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/60c06438e744.html",
       "condition": "used"
     },
     {
-      "name": "Civic Sedan EX CVT2022 Honda",
-      "vin": "2HGFE2F39NH130291",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/f12b6f9be7b5.html",
+      "name": "Civic Sedan LX CVT2020 Honda",
+      "vin": "2HGFC2F50LH002011",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/9a573975c0c3.html",
       "condition": "used"
     },
     {
@@ -1505,8 +1523,8 @@
     },
     {
       "name": "CR-V Hybrid EX-L AWD2025 Honda",
-      "vin": "2HKRS6H73SH201726",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/476c8f3727d2.html",
+      "vin": "2HKRS6H70SH213364",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/0ddf0be166ae.html",
       "condition": "used"
     },
     {
@@ -1549,12 +1567,6 @@
       "name": "CR-V LX 4WD2021 Honda",
       "vin": "2HKRW2H29MH230085",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/0c63952e4de5.html",
-      "condition": "used"
-    },
-    {
-      "name": "CR-V LX 4WD2021 Honda",
-      "vin": "2HKRW2H21MH202328",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/ef528dcbe3bd.html",
       "condition": "used"
     },
     {
@@ -1616,12 +1628,6 @@
       "name": "HR-V LX 2WD2023 Honda",
       "vin": "3CZRZ1H34PM100959",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/8c6aa4467c07.html",
-      "condition": "used"
-    },
-    {
-      "name": "HR-V LX 2WD2023 Honda",
-      "vin": "3CZRZ1H30PM100845",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/7dba6a57d5e2.html",
       "condition": "used"
     },
     {
@@ -1717,6 +1723,12 @@
       "condition": "used"
     },
     {
+      "name": "Pilot V6 EXL NAVI 6AT AWD2017 Honda",
+      "vin": "5FNYF6H7XHB506888",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/79fde31ef48d.html",
+      "condition": "used"
+    },
+    {
       "name": "Pilot EX HS 6AT2019 Honda",
       "vin": "5FNYF6H30KB506449",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/8cdb8435a1f6.html",
@@ -1771,6 +1783,12 @@
       "condition": "used"
     },
     {
+      "name": "Elantra GT Sport DCT2018 Hyundai",
+      "vin": "KMHH35LEXJU035178",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/fac13647c0ec.html",
+      "condition": "used"
+    },
+    {
       "name": "Elantra Hybrid Luxury2023 Hyundai",
       "vin": "KMHLN4AJ0PU036900",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/7a636448ee7e.html",
@@ -1813,15 +1831,15 @@
       "condition": "used"
     },
     {
-      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
-      "vin": "KMHM54AC1SA102791",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/fc20f9e0f656.html",
+      "name": "IONIQ 5 Preferred AWD Long Range w/Ultimate Pkg2024 Hyundai",
+      "vin": "KM8KRDDF8RU281213",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/2fc65659e59f.html",
       "condition": "used"
     },
     {
-      "name": "Kona 2.0L AWD Preferred2019 Hyundai",
-      "vin": "KM8K2CAA9KU218747",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/cb3ca7962ec9.html",
+      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
+      "vin": "KMHM54AC1SA102791",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/fc20f9e0f656.html",
       "condition": "used"
     },
     {
@@ -1983,6 +2001,12 @@
       "condition": "used"
     },
     {
+      "name": "F-PACE 30t AWD 300 Sport2020 Jaguar",
+      "vin": "SADCN2GX1LA635955",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/50f217568b99.html",
+      "condition": "used"
+    },
+    {
       "name": "F-PACE P575 SVR 575 Edition Auto2025 Jaguar",
       "vin": "SADCZ2FE6SA752126",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/271bf4fdd9c2.html",
@@ -2115,6 +2139,12 @@
       "condition": "used"
     },
     {
+      "name": "Telluride SX Limited AWD2023 Kia",
+      "vin": "5XYP5DGC8PG384539",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/7b9a50c533b2.html",
+      "condition": "used"
+    },
+    {
       "name": "Temerario2026 Lamborghini",
       "vin": "ZHWCC1ZC6TLA02629",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/b8ae5d3569fc.html",
@@ -2223,12 +2253,6 @@
       "condition": "used"
     },
     {
-      "name": "Discovery HSE Luxury2017 Land Rover",
-      "vin": "SALRHBBV5HA016925",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/995b55d4590e.html",
-      "condition": "used"
-    },
-    {
       "name": "Discovery Diesel Td6 HSE2018 Land Rover",
       "vin": "SALRR2RKXJA057307",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/8da29804fc6a.html",
@@ -2274,12 +2298,6 @@
       "name": "Range Rover Evoque 237hp HSE DYNAMIC2018 Land Rover",
       "vin": "SALVD2RX3JH299890",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/917d90e20c06.html",
-      "condition": "used"
-    },
-    {
-      "name": "Range Rover Evoque P250 R-Dynamic SE2021 Land Rover",
-      "vin": "SALZL2FX9MH152888",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/f7d029c35be5.html",
       "condition": "used"
     },
     {
@@ -2336,6 +2354,12 @@
       "name": "Range Rover Sport V8 Supercharged Autobiography Dynamic (2)2019 Land Rover",
       "vin": "SALWV2RE5KA875974",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/c3a77d59c560.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport V8 Supercharged HSE Dynamic2020 Land Rover",
+      "vin": "SALWR2SE8LA890954",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/5277e552b50f.html",
       "condition": "used"
     },
     {
@@ -2459,6 +2483,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport P400 Dynamic SE2026 Land Rover",
+      "vin": "SAL1L9FUXTA624731",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/9a801a7818f5.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Velar P380 HSE R-Dynamic2019 Land Rover",
       "vin": "SALYM2EV3KA783005",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/8bde36d1c757.html",
@@ -2546,6 +2576,12 @@
       "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
       "vin": "SALGS2SE2MA415990",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/c47969d36045.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
+      "vin": "SALGS2SE9MA420135",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/59551c93dd08.html",
       "condition": "used"
     },
     {
@@ -2763,12 +2799,6 @@
       "condition": "used"
     },
     {
-      "name": "Levante S2017 Maserati",
-      "vin": "ZN661YUL3HX245645",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/a718fd251965.html",
-      "condition": "used"
-    },
-    {
       "name": "Quattroporte S Q4 GranLusso2017 Maserati",
       "vin": "ZAM56RRL7H1197479",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/55a5c3731710.html",
@@ -2822,6 +2852,12 @@
       "name": "CX-50 GT AWD2024 Mazda",
       "vin": "7MMVABDMXRN217020",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/4388f67a1e64.html",
+      "condition": "used"
+    },
+    {
+      "name": "CX-70 PHEV GS-L AWD2025 Mazda",
+      "vin": "JM3KJCHA4S1107495",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/956d305ce5d1.html",
       "condition": "used"
     },
     {
@@ -2967,6 +3003,12 @@
       "condition": "used"
     },
     {
+      "name": "C300 4MATIC Sedan2019 Mercedes-Benz",
+      "vin": "55SWF8EB6KU319780",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/b2e98660a981.html",
+      "condition": "used"
+    },
+    {
       "name": "C300 4MATIC Sedan2020 Mercedes-Benz",
       "vin": "55SWF8EB4LU326955",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/cc2286d21253.html",
@@ -3006,12 +3048,6 @@
       "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KAF4HB7PR082708",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/44e82e1ef869.html",
-      "condition": "used"
-    },
-    {
-      "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
-      "vin": "W1KAF4HB6PR086622",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/1024280ccb04.html",
       "condition": "used"
     },
     {
@@ -3139,6 +3175,12 @@
       "condition": "used"
     },
     {
+      "name": "CLA35 AMG 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1K5J5BB5PN379062",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/854c63dd5eb6.html",
+      "condition": "used"
+    },
+    {
       "name": "CLE300 4MATIC Cabriolet2024 Mercedes-Benz",
       "vin": "W1KMK4HB0RF040166",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/e935843ac8ce.html",
@@ -3181,14 +3223,6 @@
       "condition": "used"
     },
     {
-      "name": "CLK63 AMG Coupe2007 Mercedes-Benz",
-      "vin": "WDB2093771F222301",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/7dc7993534f4.html",
-      "condition": "used",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "CLS450 4MATIC Coupe2019 Mercedes-Benz",
       "vin": "WDD2J5KB7KA011274",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/28943fe3e412.html",
@@ -3209,6 +3243,12 @@
       "condition": "used"
     },
     {
+      "name": "E350 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KZF8EB8PB157648",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/05c644a04e0a.html",
+      "condition": "used"
+    },
+    {
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB3SA148042",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/0f5926c7c48b.html",
@@ -3218,12 +3258,6 @@
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB9SA130337",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/a2ad60b6c3ac.html",
-      "condition": "used"
-    },
-    {
-      "name": "E400 4MATIC Coupe2018 Mercedes-Benz",
-      "vin": "WDD1J6GB2JF008682",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/b1a4ae90948d.html",
       "condition": "used"
     },
     {
@@ -3347,6 +3381,12 @@
       "condition": "used"
     },
     {
+      "name": "EQE500 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KEG2CBXPF021283",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/784d22616d55.html",
+      "condition": "used"
+    },
+    {
       "name": "EQS AMG 4MATIC+ Sedan2023 Mercedes-Benz",
       "vin": "W1KCG5FB4PA040879",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/c729f44ee2e9.html",
@@ -3362,6 +3402,12 @@
       "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KCG4EB6PA038580",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/75693b891aa6.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KCG4EB2PA040598",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/3ce91745460c.html",
       "condition": "used"
     },
     {
@@ -3386,6 +3432,12 @@
       "name": "G580e SUV2025 Mercedes-Benz",
       "vin": "W1NWM0AB0SX013042",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/4814a7c771b6.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2019 Mercedes-Benz",
+      "vin": "WDCYC7HJ8KX311583",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/069b6a2a1820.html",
       "condition": "used"
     },
     {
@@ -3571,12 +3623,6 @@
       "condition": "used"
     },
     {
-      "name": "GLB250 4MATIC SUV2023 Mercedes-Benz",
-      "vin": "W1N4M4HB9PW311266",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/97e339ec586d.html",
-      "condition": "used"
-    },
-    {
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB8SW418866",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/beb6ada3efb3.html",
@@ -3592,12 +3638,6 @@
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB3SW401764",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/bd58dffbd0ce.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLB35 AMG 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "W1N4M5BB8NW258216",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/403eec6acb51.html",
       "condition": "used"
     },
     {
@@ -3628,12 +3668,6 @@
       "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
       "vin": "W1N0G8EB9MV282113",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/abdc6b75fb59.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
-      "vin": "W1N0G8EB7MV319787",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/ad4f34e6abd8.html",
       "condition": "used"
     },
     {
@@ -3805,6 +3839,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1N0J8EB8PG152351",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/10722712920b.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC300 4MATIC SUV2024 Mercedes-Benz",
       "vin": "W1NKM4HB8RF178879",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/46b915677710.html",
@@ -3901,6 +3941,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC43 AMG 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G6EB2NV364741",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/85cca5fbf2e9.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE 3502021 Mercedes-Benz",
       "vin": "4JGFB4KB1MA298323",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/84b22b4c5e55.html",
@@ -3934,12 +3980,6 @@
       "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB4KB6NA602439",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/580df62313de.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "4JGFB4KB0NA700110",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/bea445104f71.html",
       "condition": "used"
     },
     {
@@ -3994,6 +4034,12 @@
       "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB5KB1NA774917",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/ef376ef75880.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFB5KB0NA709136",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/afaaae73fee3.html",
       "condition": "used"
     },
     {
@@ -4450,12 +4496,6 @@
     },
     {
       "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
-      "vin": "1N6ED1EK7PN612832",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/c5bc133e89a0.html",
-      "condition": "used"
-    },
-    {
-      "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
       "vin": "1N6ED1EK3PN601925",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/14370b4361de.html",
       "condition": "used"
@@ -4600,14 +4640,6 @@
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/5d06badceba8.html",
       "condition": "used",
       "price": 7999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Rogue S AWD CVT2013 Nissan",
-      "vin": "JN8AS5MV7DW147599",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/98568aba43a6.html",
-      "condition": "used",
-      "price": 9999.0,
       "price_currency": "CAD"
     },
     {
@@ -5447,9 +5479,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Outback 3.6R Limited w/ Technology at2016 Subaru",
-      "vin": "4S4BSFNC7G3212228",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/1a5ced7698c7.html",
+      "name": "Outback 3.6R Limited at2019 Subaru",
+      "vin": "4S4BSFNC2K3218365",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/36cd2506be9e.html",
       "condition": "used"
     },
     {
@@ -5746,6 +5778,12 @@
       "name": "Land Cruiser 19582025 Toyota",
       "vin": "JTEABFAJ4SK025544",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/33f564b63295.html",
+      "condition": "used"
+    },
+    {
+      "name": "Land Cruiser 19582025 Toyota",
+      "vin": "JTEABFAJ4SK019095",
+      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/used/1a9aa549ddf6.html",
       "condition": "used"
     },
     {
