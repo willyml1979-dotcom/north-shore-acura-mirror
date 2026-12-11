@@ -1,7 +1,7 @@
 {
   "dealership": "North Shore Acura",
-  "generated_at": "2026-12-10T23:59:14",
-  "vehicle_count": 1154,
+  "generated_at": "2026-12-11T00:05:43",
+  "vehicle_count": 1151,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6244,12 +6244,6 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H71TM101826",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/57a00793f0ce.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H75TM101831",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/367feda5ce9c.html",
       "condition": "new"
@@ -6975,12 +6969,6 @@
       "condition": "new"
     },
     {
-      "name": "RDX A-SPEC2025 Acura",
-      "vin": "5J8TC2H65SL803897",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/3bcd84b86798.html",
-      "condition": "new"
-    },
-    {
       "name": "RDX2026 Acura",
       "vin": "5J8TC2H46TL801026",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/4d89007845d0.html",
@@ -6990,12 +6978,6 @@
       "name": "RDX A-SPEC2026 Acura",
       "vin": "5J8TC2H64TL801592",
       "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/6a173a54127d.html",
-      "condition": "new"
-    },
-    {
-      "name": "RDX Platinum Elite A-SPEC2026 Acura",
-      "vin": "5J8TC2H82TL802242",
-      "url": "https://willyml1979-dotcom.github.io/north-shore-acura-mirror/new/49ceb66cde17.html",
       "condition": "new"
     },
     {
